@@ -1,0 +1,1090 @@
+[
+  {
+    "tokens": [
+      "any",
+      "bus",
+      "from",
+      "delhi",
+      "to",
+      "bombay",
+      "for",
+      "next",
+      "saturday",
+      "three",
+      "seats"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "any bus from delhi to bombay for next saturday three seats"
+  },
+  {
+    "tokens": [
+      "namaste"
+    ],
+    "tags": [
+      "O"
+    ],
+    "intent": "greet",
+    "text": "namaste"
+  },
+  {
+    "tokens": [
+      "show",
+      "buses",
+      "from",
+      "bhopal",
+      "to",
+      "cochin",
+      "2",
+      "passengers",
+      "next",
+      "thursday"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "B-pax_num",
+      "O",
+      "B-date_expr",
+      "I-date_expr"
+    ],
+    "intent": "search",
+    "text": "show buses from bhopal to cochin 2 passengers next thursday"
+  },
+  {
+    "tokens": [
+      "book",
+      "wheelchair",
+      "assistance"
+    ],
+    "tags": [
+      "O",
+      "B-addon_type",
+      "I-addon_type"
+    ],
+    "intent": "request_service",
+    "text": "book wheelchair assistance"
+  },
+  {
+    "tokens": [
+      "help",
+      "me",
+      "book",
+      "a",
+      "bus",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "help",
+    "text": "help me book a bus ."
+  },
+  {
+    "tokens": [
+      "from",
+      "hyderabad",
+      "to",
+      "pune",
+      "on",
+      "day",
+      "after",
+      "tomorrow"
+    ],
+    "tags": [
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "I-date_expr"
+    ],
+    "intent": "search",
+    "text": "from hyderabad to pune on day after tomorrow"
+  },
+  {
+    "tokens": [
+      "looking",
+      "for",
+      "buses",
+      "from",
+      "lucknow",
+      "to",
+      "ahmedabad",
+      "for",
+      "day",
+      "after"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr"
+    ],
+    "intent": "search",
+    "text": "looking for buses from lucknow to ahmedabad for day after"
+  },
+  {
+    "tokens": [
+      "my",
+      "tickets"
+    ],
+    "tags": [
+      "O",
+      "O"
+    ],
+    "intent": "bookings",
+    "text": "my tickets"
+  },
+  {
+    "tokens": [
+      "explain",
+      "how",
+      "to",
+      "use",
+      "this"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "help",
+    "text": "explain how to use this"
+  },
+  {
+    "tokens": [
+      "cancel",
+      "the",
+      "booking",
+      "?"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "cancel",
+    "text": "cancel the booking ?"
+  },
+  {
+    "tokens": [
+      "show",
+      "buses",
+      "from",
+      "ahmedabad",
+      "to",
+      "agra",
+      "for",
+      "tom",
+      "4",
+      "passengers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "show buses from ahmedabad to agra for tom 4 passengers"
+  },
+  {
+    "tokens": [
+      "looking",
+      "for",
+      "buses",
+      "from",
+      "goa",
+      "to",
+      "bengaluru",
+      "for",
+      "day",
+      "after",
+      "tomorrow",
+      "6",
+      "pax"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "I-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "looking for buses from goa to bengaluru for day after tomorrow 6 pax"
+  },
+  {
+    "tokens": [
+      "show",
+      "buses",
+      "from",
+      "hyderabad",
+      "to",
+      "agra",
+      "by",
+      "tom",
+      "two",
+      "people"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "show buses from hyderabad to agra by tom two people"
+  },
+  {
+    "tokens": [
+      "from",
+      "bengaluru",
+      "to",
+      "kochi",
+      "three",
+      "people"
+    ],
+    "tags": [
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "from bengaluru to kochi three people"
+  },
+  {
+    "tokens": [
+      "i",
+      "'",
+      "d",
+      "like",
+      "a",
+      "water",
+      "bottle"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-meal_item",
+      "I-meal_item"
+    ],
+    "intent": "order_food",
+    "text": "i ' d like a water bottle"
+  },
+  {
+    "tokens": [
+      "hello",
+      "!"
+    ],
+    "tags": [
+      "O",
+      "O"
+    ],
+    "intent": "greet",
+    "text": "hello !"
+  },
+  {
+    "tokens": [
+      "hey"
+    ],
+    "tags": [
+      "O"
+    ],
+    "intent": "greet",
+    "text": "hey"
+  },
+  {
+    "tokens": [
+      "cancel",
+      "the",
+      "booking"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "cancel",
+    "text": "cancel the booking"
+  },
+  {
+    "tokens": [
+      "visakhapatnam",
+      "to",
+      "calcutta",
+      "for",
+      "3",
+      "jan",
+      "five",
+      "pax"
+    ],
+    "tags": [
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "visakhapatnam to calcutta for 3 jan five pax"
+  },
+  {
+    "tokens": [
+      "need",
+      "a",
+      "noodles",
+      "and",
+      "1",
+      "sandwich",
+      "for",
+      "my",
+      "pune",
+      "to",
+      "calcutta",
+      "trip"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-meal_item",
+      "O",
+      "B-meal_qty",
+      "B-meal_item",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O"
+    ],
+    "intent": "order_food",
+    "text": "need a noodles and 1 sandwich for my pune to calcutta trip"
+  },
+  {
+    "tokens": [
+      "add",
+      "wheelchair",
+      "assistance"
+    ],
+    "tags": [
+      "O",
+      "B-addon_type",
+      "I-addon_type"
+    ],
+    "intent": "request_service",
+    "text": "add wheelchair assistance"
+  },
+  {
+    "tokens": [
+      "find",
+      "me",
+      "a",
+      "bus",
+      "from",
+      "pune",
+      "to",
+      "chandigarh",
+      "by",
+      "17",
+      "nov",
+      "five",
+      "passengers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "find me a bus from pune to chandigarh by 17 nov five passengers"
+  },
+  {
+    "tokens": [
+      "cochin",
+      "se",
+      "delhi",
+      "tak",
+      "bus",
+      "18",
+      "-",
+      "5",
+      "5",
+      "pax"
+    ],
+    "tags": [
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "I-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "cochin se delhi tak bus 18 - 5 5 pax"
+  },
+  {
+    "tokens": [
+      "hey"
+    ],
+    "tags": [
+      "O"
+    ],
+    "intent": "greet",
+    "text": "hey"
+  },
+  {
+    "tokens": [
+      "show",
+      "my",
+      "bookings",
+      "please"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "bookings",
+    "text": "show my bookings please"
+  },
+  {
+    "tokens": [
+      "can",
+      "i",
+      "get",
+      "a",
+      "vada",
+      "for",
+      "day",
+      "after",
+      "tomorrow"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-meal_item",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "I-date_expr"
+    ],
+    "intent": "order_food",
+    "text": "can i get a vada for day after tomorrow"
+  },
+  {
+    "tokens": [
+      "show",
+      "me",
+      "buses",
+      "from",
+      "chennai",
+      "to",
+      "mumbai",
+      "on",
+      "tomorrow"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "show me buses from chennai to mumbai on tomorrow"
+  },
+  {
+    "tokens": [
+      "priority",
+      "boarding"
+    ],
+    "tags": [
+      "B-addon_type",
+      "I-addon_type"
+    ],
+    "intent": "request_service",
+    "text": "priority boarding"
+  },
+  {
+    "tokens": [
+      "search",
+      "bus",
+      "from",
+      "jaipur",
+      "to",
+      "delhi",
+      "for",
+      "thursday",
+      "2",
+      "travellers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "search bus from jaipur to delhi for thursday 2 travellers"
+  },
+  {
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "go",
+      "from",
+      "nagpur",
+      "to",
+      "hyderabad",
+      "on",
+      "tomorrow"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "i want to go from nagpur to hyderabad on tomorrow"
+  },
+  {
+    "tokens": [
+      "help"
+    ],
+    "tags": [
+      "O"
+    ],
+    "intent": "help",
+    "text": "help"
+  },
+  {
+    "tokens": [
+      "guide",
+      "me"
+    ],
+    "tags": [
+      "O",
+      "O"
+    ],
+    "intent": "help",
+    "text": "guide me"
+  },
+  {
+    "tokens": [
+      "i",
+      "want",
+      "three",
+      "water",
+      "bottle",
+      "for",
+      "my",
+      "bhopal",
+      "to",
+      "bangalore",
+      "trip",
+      "for",
+      "tom"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-meal_qty",
+      "B-meal_item",
+      "I-meal_item",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "order_food",
+    "text": "i want three water bottle for my bhopal to bangalore trip for tom"
+  },
+  {
+    "tokens": [
+      "looking",
+      "for",
+      "buses",
+      "from",
+      "bombay",
+      "to",
+      "kochi",
+      "for",
+      "two"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-pax_num"
+    ],
+    "intent": "search",
+    "text": "looking for buses from bombay to kochi for two"
+  },
+  {
+    "tokens": [
+      "see",
+      "my",
+      "booked",
+      "tickets"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "bookings",
+    "text": "see my booked tickets"
+  },
+  {
+    "tokens": [
+      "search",
+      "bus",
+      "from",
+      "lucknow",
+      "to",
+      "kolkata",
+      "6",
+      "pax",
+      "for",
+      "friday"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "B-pax_num",
+      "O",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "search bus from lucknow to kolkata 6 pax for friday"
+  },
+  {
+    "tokens": [
+      "kochi",
+      "se",
+      "jaipur",
+      "ka",
+      "bus",
+      "friday",
+      "6",
+      "pax"
+    ],
+    "tags": [
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "O",
+      "B-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "kochi se jaipur ka bus friday 6 pax"
+  },
+  {
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "cancel",
+      "my",
+      "ticket"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "cancel",
+    "text": "i want to cancel my ticket"
+  },
+  {
+    "tokens": [
+      "looking",
+      "for",
+      "buses",
+      "from",
+      "pune",
+      "to",
+      "bengaluru",
+      "for",
+      "tomorrow",
+      "4",
+      "passengers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "looking for buses from pune to bengaluru for tomorrow 4 passengers"
+  },
+  {
+    "tokens": [
+      "guide",
+      "me"
+    ],
+    "tags": [
+      "O",
+      "O"
+    ],
+    "intent": "help",
+    "text": "guide me"
+  },
+  {
+    "tokens": [
+      "show",
+      "me",
+      "buses",
+      "from",
+      "visakhapatnam",
+      "to",
+      "bengaluru",
+      "tomorrow"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "show me buses from visakhapatnam to bengaluru tomorrow"
+  },
+  {
+    "tokens": [
+      "pune",
+      "to",
+      "jaipur"
+    ],
+    "tags": [
+      "B-from_city",
+      "O",
+      "B-to_city"
+    ],
+    "intent": "search",
+    "text": "pune to jaipur"
+  },
+  {
+    "tokens": [
+      "find",
+      "bus",
+      "from",
+      "visakhapatnam",
+      "to",
+      "pune",
+      "on",
+      "tonight"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "find bus from visakhapatnam to pune on tonight"
+  },
+  {
+    "tokens": [
+      "find",
+      "me",
+      "a",
+      "bus",
+      "from",
+      "bengaluru",
+      "to",
+      "new",
+      "delhi",
+      "by",
+      "tonight"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "I-to_city",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "find me a bus from bengaluru to new delhi by tonight"
+  },
+  {
+    "tokens": [
+      "where",
+      "are",
+      "my",
+      "tickets",
+      "."
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "bookings",
+    "text": "where are my tickets ."
+  },
+  {
+    "tokens": [
+      "how",
+      "does",
+      "this",
+      "work"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "intent": "help",
+    "text": "how does this work"
+  },
+  {
+    "tokens": [
+      "some",
+      "burger",
+      "on",
+      "the",
+      "chennai",
+      "to",
+      "goa",
+      "journey"
+    ],
+    "tags": [
+      "O",
+      "B-meal_item",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O"
+    ],
+    "intent": "order_food",
+    "text": "some burger on the chennai to goa journey"
+  },
+  {
+    "tokens": [
+      "bus",
+      "chahiye",
+      "pune",
+      "se",
+      "coimbatore",
+      "on",
+      "6",
+      "-",
+      "3",
+      "2",
+      "passengers"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-date_expr",
+      "I-date_expr",
+      "I-date_expr",
+      "B-pax_num",
+      "O"
+    ],
+    "intent": "search",
+    "text": "bus chahiye pune se coimbatore on 6 - 3 2 passengers"
+  },
+  {
+    "tokens": [
+      "find",
+      "me",
+      "a",
+      "bus",
+      "from",
+      "bangalore",
+      "to",
+      "ahmedabad",
+      "for",
+      "2",
+      "passengers",
+      "on",
+      "tomorrow"
+    ],
+    "tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-from_city",
+      "O",
+      "B-to_city",
+      "O",
+      "B-pax_num",
+      "O",
+      "O",
+      "B-date_expr"
+    ],
+    "intent": "search",
+    "text": "find me a bus from bangalore to ahmedabad for 2 passengers on tomorrow"
+  },
+  {
+    "tokens": [
+      "order",
+      "3",
+      "coffee",
+      "s"
+    ],
+    "tags": [
+      "O",
+      "B-meal_qty",
+      "B-meal_item",
+      "O"
+    ],
+    "intent": "order_food",
+    "text": "order 3 coffee s"
+  }
+]
